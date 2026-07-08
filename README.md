@@ -191,7 +191,7 @@ validated. Full detail — with the physics of why depth cannot be recovered —
 
 ## Author
 
-Developed by **Artur Stachnik** for **ISKA** (Institut Suisse de Spéléologie et de
+Developed by **Artur Stachnik** for **SISKA** (Institut Suisse de Spéléologie et de
 Karstologie / Swiss Institute for Speleology and Karst Studies). Built and validated
 on the Milandre cascade experiment (Switzerland, 2024).
 
@@ -201,7 +201,7 @@ If you use SeisKarst (the software, the method, or the results) in academic work
 reports, or derivative software, **please cite it**:
 
 > Stachnik, A. (2026). *SeisKarst: Seismic detection and probabilistic localization
-> of karst cascades from surface geophone arrays.* ISKA (Institut Suisse de
+> of karst cascades from surface geophone arrays.* SISKA (Institut Suisse de
 > Spéléologie et de Karstologie).
 
 A machine-readable `CITATION.cff` is included, so GitHub shows a **"Cite this
@@ -214,4 +214,4 @@ modify and redistribute it, including commercially, provided the copyright notic
 and this permission are kept. The software is provided "as is", without warranty;
 given the proof-of-concept status, validate before any operational use.
 
-Copyright © 2026 Artur Stachnik / ISKA.
+Copyright © 2026 Artur Stachnik / SISKA.

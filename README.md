@@ -186,3 +186,32 @@ Surface detection is real but **weak and short-range** (~110 m); localization is
 surface array; and the site-B transfer is *designed for* but not yet field-
 validated. Full detail — with the physics of why depth cannot be recovered — is in
 **[docs/LIMITATIONS.md](docs/LIMITATIONS.md)**.
+
+---
+
+## Author
+
+Developed by **Artur Stachnik** for **ISKA** (Institut Suisse de Spéléologie et de
+Karstologie / Swiss Institute for Speleology and Karst Studies). Built and validated
+on the Milandre cascade experiment (Switzerland, 2024).
+
+## Citing this work
+
+If you use SeisKarst (the software, the method, or the results) in academic work,
+reports, or derivative software, **please cite it**:
+
+> Stachnik, A. (2026). *SeisKarst: Seismic detection and probabilistic localization
+> of karst cascades from surface geophone arrays.* ISKA (Institut Suisse de
+> Spéléologie et de Karstologie).
+
+A machine-readable `CITATION.cff` is included, so GitHub shows a **"Cite this
+repository"** button and reference managers can import the citation directly.
+
+## License
+
+Released under the **MIT License** — see [LICENSE](LICENSE). You are free to use,
+modify and redistribute it, including commercially, provided the copyright notice
+and this permission are kept. The software is provided "as is", without warranty;
+given the proof-of-concept status, validate before any operational use.
+
+Copyright © 2026 Artur Stachnik / ISKA.

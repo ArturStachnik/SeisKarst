@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use SeisKarst, please cite it as below."
+title: "SeisKarst: Seismic detection and probabilistic localization of karst cascades from surface geophone arrays"
+abstract: >-
+  SeisKarst detects the seismic signature of an underground karst cascade
+  (turbulent water flow) from surface geophone arrays and produces a probabilistic
+  (posterior) map of the source location. It combines an unsupervised
+  change-from-baseline detector with a supervised flow-signature CNN (auto-selected
+  without labels) and inverts the decay of detectability with distance in a Bayesian
+  grid search. Built and validated on the Milandre cascade experiment (Switzerland).
+type: software
+authors:
+  - family-names: Stachnik
+    given-names: Artur
+    affiliation: "ISKA (Institut Suisse de Spéléologie et de Karstologie)"
+license: MIT
+version: "1.0.0"
+date-released: "2026-07-02"
+keywords:
+  - seismology
+  - karst
+  - passive-seismic-monitoring
+  - source-localization
+  - machine-learning

@@ -1,0 +1,18 @@
+# generated outputs and caches
+outputs/*
+!outputs/.gitkeep
+examples/synthetic_data/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# large raw data is never committed
+*.mseed

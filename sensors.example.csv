@@ -1,0 +1,10 @@
+id,east,north,elevation
+# One row per sensor. 'id' MUST match the MiniSEED station code (or the file stem)
+# used by detect_cascade.py. Coordinates in any metric CRS (UTM, CH1903+/LV95, a
+# local metric grid...). Elevation is optional but improves the depth term.
+# Accepted column synonyms: id/name/station; east/x; north/y; elevation/alt/z.
+S1,0,0,0
+S2,60,20,0
+S3,30,70,0
+S4,110,40,0
+S5,80,110,0

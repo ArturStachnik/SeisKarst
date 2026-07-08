@@ -1,0 +1,23 @@
+# SeisKarst configuration (optional). Pass with --config config.yaml, or override
+# any field on the command line. Copy this file and edit for your site.
+
+# Channel codes present in the recordings, in E, N, Z order. Names are irrelevant
+# to the model (only count and order matter). Use a single code for a 1-C site.
+components: [DPE, DPN, DPZ]
+
+# Upper band limit (Hz). 50 keeps the karst-flow band and makes the tool
+# sampling-rate agnostic. Only change if your site's flow band is higher.
+fmax_hz: 50.0
+
+# Known quiet baseline window (UTC). Strongly recommended. If omitted, the first
+# 20% of each record is assumed quiet.
+# baseline: ["2024-09-01T00:00:00", "2024-09-01T00:10:00"]
+
+# --- localization (map_source.py) ---
+# Depths (metres below the array) to scan: [start, stop, step]. Depth is not
+# resolvable from a surface array (see docs/LIMITATIONS.md); this only bounds the
+# forward model.
+depth_range: [0, 140, 10]
+
+# Horizontal grid padding (m) around the sensor footprint.
+grid_pad: 200
